@@ -1,4 +1,4 @@
-reseam_version := "0.42.2"
+reseam_version := "1.1.0"
 
 check:
     cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
